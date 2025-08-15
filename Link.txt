@@ -1,0 +1,4 @@
+https://www.datacamp.com/blog/a-beginner-s-guide-to-the-machine-learning-workflow
+
+https://www.datacamp.com/cheat-sheet/python-for-data-science-a-cheat-sheet-for-beginners
+
